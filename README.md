@@ -10,32 +10,6 @@ The dataset contains 2,500 configuration-level feature records across 25 materia
 
 ## Getting started
 
-### 1. Extract the bundled archives (required)
-
-After cloning or downloading this repository, extract the following three ZIP archives located in `Python_Codes/` before running any analysis:
-
-- `historical.zip` → `Python_Codes/historical/`
-- `S13.zip` → `Python_Codes/S13/`
-- `table.zip` → `Python_Codes/table/`
-
-Extract each archive so that its original directory structure is restored. If the ZIP already contains its named top-level directory, extract it directly into `Python_Codes/`; otherwise, extract its contents into the corresponding named directory. On Windows, use **Extract All** in File Explorer; on macOS or Linux, use the system archive utility. Do not create duplicate nested directories such as `Python_Codes/S13/S13/` or `Python_Codes/table/table/`.
-
-Before proceeding, confirm that the following paths exist relative to the repository root:
-
-```text
-Python_Codes/
-    historical/
-    S13/
-        solver_check.py
-    table/
-        input/
-        reference/
-```
-
-These archives contain the original analysis support files and processed data, not the optional large raw switching archives described below. If the three directories already exist in their extracted form, this step can be skipped. Keep the ZIP files unchanged if archive integrity checks are needed.
-
-### 2. Set up the Python environment and run the analyses
-
 The recorded verification environment used Python 3.13.5 and the dependency versions in `requirements.txt`. From the repository root:
 
 ```bash
@@ -45,11 +19,9 @@ python -m pip install -r requirements.txt
 python run_full.py
 ```
 
-On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.ps1` instead (or use `.venv\Scripts\activate.bat` in Command Prompt). Use `python run_full.py --skip-s13` to omit the computationally more expensive solver comparison. The core workflow starts from processed data; it does not require LAMMPS or full atom-level trajectories. The individual analysis stages have recorded verification results. A release-stage replay reached the archived solver aggregation with the core numerical checks passing; the full invocation did not finish within the execution time limit. A clean-environment end-to-end run remains pending.
+On Windows, activate the environment with `.venv\Scripts\activate` instead. Use `python run_full.py --skip-s13` to omit the computationally more expensive solver comparison. The core workflow starts from processed data; it does not require LAMMPS or full atom-level trajectories. The individual analysis stages have recorded verification results. A release-stage replay reached the archived solver aggregation with the core numerical checks passing; the full invocation did not finish within the execution time limit. A clean-environment end-to-end run remains pending.
 
 ## Repository contents
-
-The paths below describe the repository after extracting the three bundled archives.
 
 | Path | Contents |
 | --- | --- |
@@ -105,4 +77,4 @@ The repository supports reproduction of the principal analyses from processed da
 
 ## Citation and licensing
 
-Please cite the accompanying manuscript when using these materials. Bibliographic and release identifiers will be updated upon deposition. See `CITATION.cff` for manuscript metadata and `LICENSE` for the MIT license applicable to original source code, subject to the authors’ rights to release it. Data and third-party materials are not automatically relicensed under MIT; their applicable terms and redistribution permissions must be confirmed separately.
+Please cite the accompanying manuscript when using these materials. Bibliographic and release identifiers will be updated upon deposition. See `CITATION.cff` for manuscript metadata and `LICENSE` for the pending licensing status. Code and data licensing must be confirmed by the authors before public distribution; third-party simulation inputs may be subject to separate terms.
