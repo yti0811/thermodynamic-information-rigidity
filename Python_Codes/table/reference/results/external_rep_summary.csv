@@ -1,0 +1,10 @@
+rep,variant,abs_error
+SLE,Al500_unrounded,8.610840152980566
+SLE,archived,8.6249025187171
+SLE,corrected,8.612402518717074
+SLE_Voro,Al500_unrounded,8.416782395478325
+SLE_Voro,archived,8.430844761214859
+SLE_Voro,corrected,8.418344761214833
+full,Al500_unrounded,7.928661435110829
+full,archived,7.942723800847363
+full,corrected,7.930223800847337

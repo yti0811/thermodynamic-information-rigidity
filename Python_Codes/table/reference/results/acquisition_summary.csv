@@ -1,0 +1,13 @@
+variant,selection,error
+Al500_unrounded,compliance,1.0761552276360167
+Al500_unrounded,nearest,1.2345929047502295
+Al500_unrounded,none,7.928661435110829
+Al500_unrounded,random,1.8826866158635458
+archived,compliance,1.1167758849486962
+archived,nearest,1.275213562062909
+archived,none,7.942723800847363
+archived,random,1.9129354087068684
+corrected,compliance,1.0806682892622534
+corrected,nearest,1.2391059663764663
+corrected,none,7.930223800847337
+corrected,random,1.8860473361288632
