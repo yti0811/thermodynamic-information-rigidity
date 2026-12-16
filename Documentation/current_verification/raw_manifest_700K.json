@@ -1,0 +1,254 @@
+[
+  {
+    "directory": "switch_0200ps_rep_01",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 200,
+    "equilibration_ps": 200,
+    "replica": 1,
+    "velocity_seed": 672341,
+    "langevin_seed": 680260,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0200ps_rep_02",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 200,
+    "equilibration_ps": 200,
+    "replica": 2,
+    "velocity_seed": 777070,
+    "langevin_seed": 784989,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0200ps_rep_03",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 200,
+    "equilibration_ps": 200,
+    "replica": 3,
+    "velocity_seed": 881799,
+    "langevin_seed": 889718,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0400ps_rep_01",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 400,
+    "equilibration_ps": 200,
+    "replica": 1,
+    "velocity_seed": 986528,
+    "langevin_seed": 994447,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0400ps_rep_02",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 400,
+    "equilibration_ps": 200,
+    "replica": 2,
+    "velocity_seed": 1091257,
+    "langevin_seed": 1099176,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0400ps_rep_03",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 400,
+    "equilibration_ps": 200,
+    "replica": 3,
+    "velocity_seed": 1195986,
+    "langevin_seed": 1203905,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0800ps_rep_01",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 800,
+    "equilibration_ps": 200,
+    "replica": 1,
+    "velocity_seed": 1300715,
+    "langevin_seed": 1308634,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0800ps_rep_02",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 800,
+    "equilibration_ps": 200,
+    "replica": 2,
+    "velocity_seed": 1405444,
+    "langevin_seed": 1413363,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  },
+  {
+    "directory": "switch_0800ps_rep_03",
+    "system": "Ti64",
+    "temperature_K": 700.0,
+    "switch_ps": 800,
+    "equilibration_ps": 200,
+    "replica": 3,
+    "velocity_seed": 1510173,
+    "langevin_seed": 1518092,
+    "spring_eV_A2": [
+      0.0548,
+      0.2734,
+      0.0976
+    ],
+    "timestep_ps": 0.001,
+    "source_paths": {
+      "restart": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil",
+      "library": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam",
+      "potential": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam",
+      "template": "/home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/Extra_C_rep/fl_convergence_ti64.in"
+    },
+    "source_sha256": {
+      "restart": "5c1a1c1794cf6aa8b6af9b0fe84538de29d59e1d164f386c4294d7f18fd8692c",
+      "library": "6fab3d3a19614822d4cabb0c7ec7809403b27ba8081fd243518d3c709628d00f",
+      "potential": "e0a72164425530906524dff9b29908ab45c38edbdbd3661b62a7272899067e3f",
+      "template": "ded2d2af26c8c423c2dc5592618c03c88e77363e79cd0b0822604156a83ada3e"
+    }
+  }
+]

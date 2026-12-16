@@ -1,0 +1,5 @@
+dataset,kind,intervals,max_difference
+AlCu_D,common,24,0.0005670478366255338
+AlCu_D,default_S2,8,5.9553791231792275e-08
+Ti_Q,common,36,7.861446850654374e-05
+Ti_Q,default_S2,12,3.657843006266148e-08

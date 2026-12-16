@@ -1,0 +1,56 @@
+snapshot match max meV/atom 2.1685124806936074e-05
+    system   scope  anchor_edge_rank  max_abs_fixed_anchor  minimax_free_anchor
+        Al last100                 5              0.088298             0.048138
+        Cu last100                 5              0.037685             0.025025
+      Ti64 last100                 5             11.819062             4.226757
+      Ti64 full300                 5             11.811931             4.223984
+alpha-TiAl last100                 5              0.065065             0.019519
+  beta-TiV last100                 5              0.066488             0.019946
+endpoint AlCu MAE 0.2490060295836649
+domain  rep     
+AlCu    SLE         8.612403
+        SLE_Voro    8.418345
+        full        7.930224
+Ti      SLE         1.744319
+        SLE_Voro    1.708115
+        full        1.612743
+Name: error, dtype: float64
+                      width  max_violation  solver_success
+domain rep                                                
+AlCu   SLE       104.116235   3.972673e-09               8
+       SLE_Voro  123.182087   6.054734e-11               8
+       full      173.134791   4.049849e-10               8
+Ti     SLE        15.070084   4.699643e-10              12
+       SLE_Voro   15.773723   6.242917e-11              12
+       full       19.034928   9.040990e-11              12
+           state    within     ridge
+domain                              
+AlCu    0.297272  0.577736  0.124992
+Ti      0.655672  0.252516  0.091813
+                  MAE  state_RMSE  within_RMSE
+domain eta                                    
+AlCu   0.0  11.676720    0.107422     1.421033
+       0.1  12.860468    0.161838     0.447262
+       1.0   7.930224    0.257858     0.243770
+Ti     0.0   1.627488    0.110286     1.208570
+       0.1   1.452190    0.153805     0.388371
+       1.0   1.612743    0.219111     0.239358
+updates 80 44 -0.01755809116678863
+joint 1.361399881716352e-11
+sequential 1.6768808563938364e-12
+rigidity_ratio 3.725020292222325e-12
+Factorized Ridge [np.float64(1.7085934676055665), np.float64(4.951344109741881), np.float64(6.259528966425458), np.float64(5.605436538083669), np.float64(5.926906095221125)] sign 11
+Joint P [np.float64(1.4649311955267397), np.float64(12.03915648569203), np.float64(3.336933743296047), np.float64(7.688045114494039), np.float64(4.056267717053894)] sign 11
+Joint U [np.float64(1.612743101576952), np.float64(12.628247739436315), np.float64(3.232199862250855), np.float64(7.930223800843585), np.float64(5.2224872449059685)] sign 11
+PASS: all 15 reported MAEs and all three sign counts reproduced.
+PASS Fig S2
+PASS Python_Codes/table/generated/run_register_completed.csv 120 0.0
+PASS Python_Codes/table/generated/replay_predictions.csv 60 0.0
+PASS Python_Codes/table/generated/replay_common_caps.csv 60 0.0
+PASS Python_Codes/table/generated/caloric_corrected_scopes.csv 30 0.0
+PASS: exact processed snapshot equality (2500, 37)
+dataset       kind  intervals  max_difference
+ AlCu_D     common         24    5.670478e-04
+ AlCu_D default_S2          8    5.955379e-08
+   Ti_Q     common         36    7.861447e-05
+   Ti_Q default_S2         12    3.657843e-08

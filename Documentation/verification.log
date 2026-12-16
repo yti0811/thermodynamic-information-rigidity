@@ -1,0 +1,25 @@
+domain eta                                    
+AlCu   0.0  11.676720    0.107422     1.421033
+       0.1  12.860468    0.161838     0.447262
+       1.0   7.930224    0.257858     0.243770
+Ti     0.0   1.627488    0.110286     1.208570
+       0.1   1.452190    0.153805     0.388371
+       1.0   1.612743    0.219111     0.239358
+updates 80 44 -0.01755809116678863
+joint 1.361399881716352e-11
+sequential 1.6768808563938364e-12
+rigidity_ratio 3.725020292222325e-12
+Factorized Ridge [np.float64(1.7085934676055665), np.float64(4.951344109741881), np.float64(6.259528966425458), np.float64(5.605436538083669), np.float64(5.926906095221125)] sign 11
+Joint P [np.float64(1.4649311955267397), np.float64(12.03915648569203), np.float64(3.336933743296047), np.float64(7.688045114494039), np.float64(4.056267717053894)] sign 11
+Joint U [np.float64(1.612743101576952), np.float64(12.628247739436315), np.float64(3.232199862250855), np.float64(7.930223800843585), np.float64(5.2224872449059685)] sign 11
+PASS: all 15 reported MAEs and all three sign counts reproduced.
+    400       2.0        0.05                               48.41188                        -1.59280                            50.00468
+    800       2.0        0.05                               41.87742                        -0.61095                            42.48837
+max sparse error 0.21793043065221696
+PASS Python_Codes/table/generated/run_register_completed.csv 120 0.0
+PASS Python_Codes/table/generated/replay_predictions.csv 60 0.0
+PASS Python_Codes/table/generated/replay_common_caps.csv 60 0.0
+PASS Python_Codes/table/generated/caloric_corrected_scopes.csv 30 0.0
+PASS Python_Codes/table/generated/path_component_integrals.csv 18 0.0
+PASS Fig S2
+PASS Fig 5f spring endpoints

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this code or data."
+title: "Thermodynamic information rigidity: code and data"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Do Young
+  - family-names: Hwang
+    given-names: Yunjae
+  - family-names: Park
+    given-names: Hyung Wook
+  - family-names: Wang
+    given-names: Duck Hyun
+  - family-names: Yi
+    given-names: Taeil
+preferred-citation:
+  type: unpublished
+  title: "What makes free energy predictable? Thermodynamic information rigidity and the provenance of constraints"
+  authors:
+    - family-names: Kim
+      given-names: Do Young
+    - family-names: Hwang
+      given-names: Yunjae
+    - family-names: Park
+      given-names: Hyung Wook
+    - family-names: Wang
+      given-names: Duck Hyun
+    - family-names: Yi
+      given-names: Taeil
