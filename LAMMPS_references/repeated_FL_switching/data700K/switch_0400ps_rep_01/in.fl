@@ -1,0 +1,94 @@
+#!/usr/bin/env lmp
+# Fixed-cell Frenkel-Ladd switching convergence for the full Ti-Al-V cell.
+# Required -var values:
+# RST LIB POT TEMP KTI KAL KV EQ SW SEEDV SEEDL
+
+units          metal
+dimension      3
+atom_style     atomic
+
+read_restart   /home/yti0811/Desktop/data_ex2/NPJ_CM_01/Annealing/abTi64_2/MSD/T700/restart.400000.equil
+reset_timestep 0
+
+group          Ti type 1
+group          Al type 2
+group          V  type 3
+
+pair_style     meam
+pair_coeff     * * /home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/library_Ti6Al4V.meam Ti Al V /home/yti0811/Desktop/data_ex2/NPJ_CM_01/MEAM/TiAlV.meam Ti Al V
+
+neighbor       2.0 bin
+neigh_modify   delay 0 every 1 check yes
+timestep       0.001
+
+variable       nall equal count(all)
+variable       nti  equal count(Ti)
+variable       nal  equal count(Al)
+variable       nv   equal count(V)
+variable       boxvol equal vol
+variable       boxlx equal lx
+variable       boxly equal ly
+variable       boxlz equal lz
+
+variable       vxcm equal vcm(all,x)
+variable       vycm equal vcm(all,y)
+variable       vzcm equal vcm(all,z)
+variable       rxcm equal xcm(all,x)
+variable       rycm equal xcm(all,y)
+variable       rzcm equal xcm(all,z)
+
+# Each job starts from the same restart but receives independent recorded seeds.
+velocity       all create ${TEMP} ${SEEDV} dist gaussian mom yes rot no
+velocity       all zero linear
+
+fix            integrate all nve
+fix            springTi Ti ti/spring ${KTI} ${SW} ${EQ} function 2
+fix            springAl Al ti/spring ${KAL} ${SW} ${EQ} function 2
+fix            springV  V  ti/spring ${KV} ${SW} ${EQ} function 2
+
+# Keep pe as the physical interatomic-potential energy.
+fix_modify     springTi energy no
+fix_modify     springAl energy no
+fix_modify     springV  energy no
+
+fix            bath all langevin ${TEMP} ${TEMP} 0.1 ${SEEDL} zero yes
+
+variable       dE equal pe-(f_springTi+f_springAl+f_springV)
+variable       lam equal f_springTi[1]
+variable       lamerr equal abs(f_springTi[1]-f_springAl[1])+abs(f_springTi[1]-f_springV[1])
+
+thermo         1000
+thermo_style   custom step temp pe etotal press vol v_lam v_lamerr v_vxcm v_vycm v_vzcm v_rxcm v_rycm v_rzcm
+thermo_modify  format float %.16g flush yes
+
+run            0
+
+print "natoms,Ti,Al,V,T_K,volume_A3,Lx_A,Ly_A,Lz_A,velocity_seed,langevin_seed" file metadata.csv screen no
+print "${nall},${nti},${nal},${nv},${TEMP},${boxvol},${boxlx},${boxly},${boxlz},${SEEDV},${SEEDL}" append metadata.csv screen no
+
+# Lambda=0 equilibration.
+run            ${EQ}
+
+# Explicit initial endpoint plus one record per switching timestep.
+print "# dE_total_eV lambda" file forward.dat screen no
+print "$(v_dE:%.16g) $(v_lam:%.16g)" append forward.dat screen no
+fix            fw all print 1 "$(v_dE:%.16g) $(v_lam:%.16g)" append forward.dat screen no title "# switching"
+run            ${SW}
+unfix          fw
+
+# Lambda=1 equilibration.
+run            ${EQ}
+
+print "# dE_total_eV lambda" file backward.dat screen no
+print "$(v_dE:%.16g) $(v_lam:%.16g)" append backward.dat screen no
+fix            bw all print 1 "$(v_dE:%.16g) $(v_lam:%.16g)" append backward.dat screen no title "# switching"
+run            ${SW}
+unfix          bw
+
+unfix          bath
+unfix          springTi
+unfix          springAl
+unfix          springV
+unfix          integrate
+
+print          "FL_PAIR_COMPLETED" screen yes
